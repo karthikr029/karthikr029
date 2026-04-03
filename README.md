@@ -1,7 +1,7 @@
 # Hey there, fellow code explorer! 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&width=500&lines=Building+the+future,+one+commit+at+a+time!" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&width=400&lines=//+TODO:+write+clever+bio" alt="Typing SVG">
 </p>
 
 ---
